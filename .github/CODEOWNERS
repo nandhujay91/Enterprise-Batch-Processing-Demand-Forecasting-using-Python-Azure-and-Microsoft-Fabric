@@ -1,0 +1,22 @@
+
+# Default repository ownership
+* @nandhujay91
+
+# Application source code
+/src/ @nandhujay91
+
+# Automated tests
+/tests/ @nandhujay91
+
+# CI/CD and repository automation
+/.github/ @nandhujay91
+
+# Architecture and technical documentation
+/docs/ @nandhujay91
+
+# Azure and Microsoft Fabric deployment
+/deploy/ @nandhujay91
+
+# SQL models and database scripts
+/sql/ @nandhujay91
+/migrations/ @nandhujay91
