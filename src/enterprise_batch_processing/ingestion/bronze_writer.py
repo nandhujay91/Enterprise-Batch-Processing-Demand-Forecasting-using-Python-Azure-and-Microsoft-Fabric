@@ -1,7 +1,7 @@
 """Write ingested source data to the Bronze layer."""
 
 import logging
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 
 import pandas as pd
 
@@ -27,7 +27,10 @@ class BronzeWriter:
         if not dataset_name.strip():
             raise ValueError("Dataset name cannot be empty.")
 
-        if Path(dataset_name).name != dataset_name:
+        if (
+            Path(dataset_name).name != dataset_name
+            or PureWindowsPath(dataset_name).name != dataset_name
+        ):
             raise ValueError("Dataset name must not contain directory paths.")
 
         self.output_dir.mkdir(parents=True, exist_ok=True)
