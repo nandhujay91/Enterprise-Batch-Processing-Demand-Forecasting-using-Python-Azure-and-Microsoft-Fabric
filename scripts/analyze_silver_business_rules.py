@@ -25,7 +25,7 @@ def main() -> None:
     if not silver_files:
         raise FileNotFoundError("No Parquet files found in the Silver layer.")
 
-    analysis_reports = []
+    analysis_reports: list[dict[str, int | str]] = []
 
     for file_path in silver_files:
         logging.info("Analyzing Silver dataset: %s", file_path.name)
@@ -33,9 +33,13 @@ def main() -> None:
         dataframe = pd.read_parquet(file_path, engine="pyarrow")
 
         report = analyzer.analyze(dataframe)
-        report["file_name"] = file_path.name
 
-        analysis_reports.append(report)
+        analysis_report: dict[str, int | str] = {
+            **report,
+            "file_name": file_path.name,
+        }
+
+        analysis_reports.append(analysis_report)
 
     settings.reports_dir.mkdir(parents=True, exist_ok=True)
 
@@ -46,26 +50,29 @@ def main() -> None:
 
     print("\nSilver business-rule analysis completed.")
 
-    for report in analysis_reports:
-        print(f"\nDataset: {report['file_name']}")
-        print(f"Total rows: {report['total_rows']:,}")
-        print(f"Unique invoices: {report['unique_invoices']:,}")
-        print(f"Unique products: {report['unique_products']:,}")
-        print(f"Duplicate rows: {report['duplicate_rows']:,}")
-        print(f"Cancellation invoice rows: {report['cancellation_invoice_rows']:,}")
-        print(f"Negative quantity rows: {report['negative_quantity_rows']:,}")
+    for analysis_report in analysis_reports:
+        print(f"\nDataset: {analysis_report['file_name']}")
+        print(f"Total rows: {analysis_report['total_rows']:,}")
+        print(f"Unique invoices: {analysis_report['unique_invoices']:,}")
+        print(f"Unique products: {analysis_report['unique_products']:,}")
+        print(f"Duplicate rows: {analysis_report['duplicate_rows']:,}")
+        print(
+            "Cancellation invoice rows: "
+            f"{analysis_report['cancellation_invoice_rows']:,}"
+        )
+        print(f"Negative quantity rows: {analysis_report['negative_quantity_rows']:,}")
         print(
             "Negative quantity with C invoice: "
-            f"{report['negative_quantity_with_c_invoice']:,}"
+            f"{analysis_report['negative_quantity_with_c_invoice']:,}"
         )
         print(
             "Negative quantity without C invoice: "
-            f"{report['negative_quantity_without_c_invoice']:,}"
+            f"{analysis_report['negative_quantity_without_c_invoice']:,}"
         )
-        print(f"Negative price rows: {report['negative_price_rows']:,}")
-        print(f"Zero price rows: {report['zero_price_rows']:,}")
-        print(f"Missing customer IDs: {report['missing_customer_ids']:,}")
-        print(f"Missing descriptions: {report['missing_descriptions']:,}")
+        print(f"Negative price rows: {analysis_report['negative_price_rows']:,}")
+        print(f"Zero price rows: {analysis_report['zero_price_rows']:,}")
+        print(f"Missing customer IDs: {analysis_report['missing_customer_ids']:,}")
+        print(f"Missing descriptions: {analysis_report['missing_descriptions']:,}")
 
     print(f"\nAnalysis report saved to: {report_path}")
 

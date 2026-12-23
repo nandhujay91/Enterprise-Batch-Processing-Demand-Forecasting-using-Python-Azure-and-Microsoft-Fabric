@@ -2,6 +2,7 @@
 
 import json
 import logging
+from typing import cast
 
 import pandas as pd
 
@@ -70,7 +71,10 @@ def main() -> None:
 
         print("\nCountry summary:")
 
-        country_summary = report["country_summary"]
+        country_summary = cast(
+            list[dict[str, object]],
+            report["country_summary"],
+        )
 
         for country in country_summary:
             print(
@@ -81,7 +85,10 @@ def main() -> None:
 
         print("\nSample records:")
 
-        sample_records = report["sample_records"]
+        sample_records = cast(
+            list[dict[str, object]],
+            report["sample_records"],
+        )
 
         for record in sample_records[:5]:
             print(
