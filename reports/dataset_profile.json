@@ -1,0 +1,98 @@
+{
+    "dataset_name": "online_retail_II.xlsx",
+    "sheet_count": 2,
+    "sheets": {
+        "Year 2009-2010": {
+            "row_count": 525461,
+            "column_count": 8,
+            "columns": {
+                "Invoice": "object",
+                "StockCode": "object",
+                "Description": "object",
+                "Quantity": "int64",
+                "InvoiceDate": "datetime64[us]",
+                "Price": "float64",
+                "Customer ID": "float64",
+                "Country": "str"
+            },
+            "missing_values": {
+                "Description": {
+                    "count": 2928,
+                    "percentage": 0.56
+                },
+                "Customer ID": {
+                    "count": 107927,
+                    "percentage": 20.54
+                }
+            },
+            "duplicate_rows": 6865,
+            "date_ranges": {
+                "InvoiceDate": {
+                    "minimum": "2009-12-01 07:45:00",
+                    "maximum": "2010-12-09 20:01:00",
+                    "invalid_or_missing": 0
+                }
+            },
+            "numeric_quality": {
+                "Quantity": {
+                    "minimum": -9600.0,
+                    "maximum": 19152.0,
+                    "negative_count": 12326,
+                    "zero_count": 0
+                },
+                "Price": {
+                    "minimum": -53594.36,
+                    "maximum": 25111.09,
+                    "negative_count": 3,
+                    "zero_count": 3687
+                }
+            }
+        },
+        "Year 2010-2011": {
+            "row_count": 541910,
+            "column_count": 8,
+            "columns": {
+                "Invoice": "object",
+                "StockCode": "object",
+                "Description": "object",
+                "Quantity": "int64",
+                "InvoiceDate": "datetime64[us]",
+                "Price": "float64",
+                "Customer ID": "float64",
+                "Country": "str"
+            },
+            "missing_values": {
+                "Description": {
+                    "count": 1454,
+                    "percentage": 0.27
+                },
+                "Customer ID": {
+                    "count": 135080,
+                    "percentage": 24.93
+                }
+            },
+            "duplicate_rows": 5268,
+            "date_ranges": {
+                "InvoiceDate": {
+                    "minimum": "2010-12-01 08:26:00",
+                    "maximum": "2011-12-09 12:50:00",
+                    "invalid_or_missing": 0
+                }
+            },
+            "numeric_quality": {
+                "Quantity": {
+                    "minimum": -80995.0,
+                    "maximum": 80995.0,
+                    "negative_count": 10624,
+                    "zero_count": 0
+                },
+                "Price": {
+                    "minimum": -11062.06,
+                    "maximum": 38970.0,
+                    "negative_count": 2,
+                    "zero_count": 2515
+                }
+            }
+        }
+    }
+}
