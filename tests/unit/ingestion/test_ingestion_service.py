@@ -16,13 +16,20 @@ def test_ingest_sheet_successfully(tmp_path: Path) -> None:
 
     expected_data = pd.DataFrame(
         {
-            "Invoice": [536365, 536366],
+            "Invoice": pd.Series(
+                ["536365", "536366"],
+                dtype="string",
+            ),
             "Quantity": [6, 10],
             "Price": [2.55, 3.39],
         }
     )
 
-    expected_data.to_excel(file_path, index=False, sheet_name="Sales")
+    expected_data.to_excel(
+        file_path,
+        index=False,
+        sheet_name="Sales",
+    )
 
     service = IngestionService(file_path=file_path)
     actual_data, metadata = service.ingest_sheet("Sales")
@@ -37,7 +44,9 @@ def test_ingest_sheet_successfully(tmp_path: Path) -> None:
     assert metadata.error_message is None
 
 
-def test_ingest_sheet_raises_error_for_missing_file(tmp_path: Path) -> None:
+def test_ingest_sheet_raises_error_for_missing_file(
+    tmp_path: Path,
+) -> None:
     """Verify ingestion fails when the source file is missing."""
     file_path = tmp_path / "missing.xlsx"
 
