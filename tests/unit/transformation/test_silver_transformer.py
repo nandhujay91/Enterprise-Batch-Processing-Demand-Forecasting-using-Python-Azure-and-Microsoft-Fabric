@@ -1,4 +1,3 @@
-
 """Unit tests for the Silver transformer."""
 
 import pandas as pd
