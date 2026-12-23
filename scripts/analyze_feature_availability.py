@@ -1,4 +1,3 @@
-
 """Analyze forecasting feature availability by chronological split."""
 
 import pandas as pd
