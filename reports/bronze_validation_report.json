@@ -1,0 +1,44 @@
+[
+    {
+        "file_name": "online_retail_2009_2010.parquet",
+        "row_count": 525461,
+        "column_count": 8,
+        "missing_values": {
+            "Invoice": 0,
+            "StockCode": 0,
+            "Description": 2928,
+            "Quantity": 0,
+            "InvoiceDate": 0,
+            "Price": 0,
+            "Customer ID": 107927,
+            "Country": 0
+        },
+        "duplicate_rows": 6865,
+        "negative_quantity_rows": 12326,
+        "zero_quantity_rows": 0,
+        "negative_price_rows": 3,
+        "zero_price_rows": 3687,
+        "invalid_invoice_dates": 0
+    },
+    {
+        "file_name": "online_retail_2010_2011.parquet",
+        "row_count": 541910,
+        "column_count": 8,
+        "missing_values": {
+            "Invoice": 0,
+            "StockCode": 0,
+            "Description": 1454,
+            "Quantity": 0,
+            "InvoiceDate": 0,
+            "Price": 0,
+            "Customer ID": 135080,
+            "Country": 0
+        },
+        "duplicate_rows": 5268,
+        "negative_quantity_rows": 10624,
+        "zero_quantity_rows": 0,
+        "negative_price_rows": 2,
+        "zero_price_rows": 2515,
+        "invalid_invoice_dates": 0
+    }
+]

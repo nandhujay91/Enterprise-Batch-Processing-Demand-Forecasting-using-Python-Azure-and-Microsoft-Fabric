@@ -1,0 +1,32 @@
+[
+    {
+        "total_rows": 525461,
+        "unique_invoices": 28816,
+        "unique_products": 4632,
+        "duplicate_rows": 6865,
+        "cancellation_invoice_rows": 10206,
+        "negative_quantity_rows": 12326,
+        "negative_quantity_with_c_invoice": 10205,
+        "negative_quantity_without_c_invoice": 2121,
+        "negative_price_rows": 3,
+        "zero_price_rows": 3687,
+        "missing_customer_ids": 107927,
+        "missing_descriptions": 2928,
+        "file_name": "online_retail_2009_2010.parquet"
+    },
+    {
+        "total_rows": 541910,
+        "unique_invoices": 25900,
+        "unique_products": 4070,
+        "duplicate_rows": 5268,
+        "cancellation_invoice_rows": 9288,
+        "negative_quantity_rows": 10624,
+        "negative_quantity_with_c_invoice": 9288,
+        "negative_quantity_without_c_invoice": 1336,
+        "negative_price_rows": 2,
+        "zero_price_rows": 2515,
+        "missing_customer_ids": 135080,
+        "missing_descriptions": 1454,
+        "file_name": "online_retail_2010_2011.parquet"
+    }
+]

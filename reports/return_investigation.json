@@ -1,0 +1,454 @@
+[
+    {
+        "total_return_candidate_rows": 2121,
+        "unique_invoices": 2121,
+        "unique_products": 1728,
+        "unique_customers": 0,
+        "missing_customer_id_rows": 2121,
+        "total_negative_quantity": -366128,
+        "total_transaction_value": 0.0,
+        "zero_price_rows": 2121,
+        "positive_price_rows": 0,
+        "negative_price_rows": 0,
+        "minimum_price": 0.0,
+        "maximum_price": 0.0,
+        "absolute_transaction_value": 0.0,
+        "country_summary": [
+            {
+                "country": "United Kingdom",
+                "transaction_rows": 2121,
+                "unique_invoices": 2121,
+                "negative_quantity": -366128
+            }
+        ],
+        "sample_records": [
+            {
+                "invoice": "489464",
+                "stock_code": "21733",
+                "description": "85123a mixed",
+                "quantity": -96,
+                "invoice_date": "2009-12-01 10:52:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489463",
+                "stock_code": "71477",
+                "description": "short",
+                "quantity": -240,
+                "invoice_date": "2009-12-01 10:52:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489467",
+                "stock_code": "85123A",
+                "description": "21733 mixed",
+                "quantity": -192,
+                "invoice_date": "2009-12-01 10:53:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489521",
+                "stock_code": "21646",
+                "description": null,
+                "quantity": -50,
+                "invoice_date": "2009-12-01 11:44:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489655",
+                "stock_code": "20683",
+                "description": null,
+                "quantity": -44,
+                "invoice_date": "2009-12-01 17:26:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489660",
+                "stock_code": "35956",
+                "description": "lost",
+                "quantity": -1043,
+                "invoice_date": "2009-12-01 17:43:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489663",
+                "stock_code": "35605A",
+                "description": "damages",
+                "quantity": -117,
+                "invoice_date": "2009-12-01 18:02:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489806",
+                "stock_code": "18010",
+                "description": null,
+                "quantity": -770,
+                "invoice_date": "2009-12-02 12:42:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489820",
+                "stock_code": "21133",
+                "description": "invcd as 84879?",
+                "quantity": -720,
+                "invoice_date": "2009-12-02 13:23:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489821",
+                "stock_code": "85049G",
+                "description": null,
+                "quantity": -240,
+                "invoice_date": "2009-12-02 13:25:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489899",
+                "stock_code": "79323GR",
+                "description": "sold as gold",
+                "quantity": -954,
+                "invoice_date": "2009-12-03 09:41:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "489901",
+                "stock_code": "21098",
+                "description": null,
+                "quantity": -200,
+                "invoice_date": "2009-12-03 09:47:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "490007",
+                "stock_code": "84347",
+                "description": "21494",
+                "quantity": -720,
+                "invoice_date": "2009-12-03 12:09:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "490016",
+                "stock_code": "21982",
+                "description": null,
+                "quantity": -1012,
+                "invoice_date": "2009-12-03 12:30:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "490055",
+                "stock_code": "20620",
+                "description": null,
+                "quantity": -25,
+                "invoice_date": "2009-12-03 13:22:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "490084",
+                "stock_code": "85064",
+                "description": null,
+                "quantity": -89,
+                "invoice_date": "2009-12-03 15:37:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "490130",
+                "stock_code": "21493",
+                "description": "lost?",
+                "quantity": -600,
+                "invoice_date": "2009-12-03 18:28:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "490146",
+                "stock_code": "21558",
+                "description": null,
+                "quantity": -169,
+                "invoice_date": "2009-12-04 09:29:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "490165",
+                "stock_code": "21493",
+                "description": null,
+                "quantity": -106,
+                "invoice_date": "2009-12-04 11:32:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "490354",
+                "stock_code": "21489",
+                "description": null,
+                "quantity": -23,
+                "invoice_date": "2009-12-04 16:39:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            }
+        ],
+        "file_name": "online_retail_2009_2010.parquet"
+    },
+    {
+        "total_return_candidate_rows": 1336,
+        "unique_invoices": 1336,
+        "unique_products": 1082,
+        "unique_customers": 0,
+        "missing_customer_id_rows": 1336,
+        "total_negative_quantity": -206957,
+        "total_transaction_value": 0.0,
+        "zero_price_rows": 1336,
+        "positive_price_rows": 0,
+        "negative_price_rows": 0,
+        "minimum_price": 0.0,
+        "maximum_price": 0.0,
+        "absolute_transaction_value": 0.0,
+        "country_summary": [
+            {
+                "country": "United Kingdom",
+                "transaction_rows": 1336,
+                "unique_invoices": 1336,
+                "negative_quantity": -206957
+            }
+        ],
+        "sample_records": [
+            {
+                "invoice": "536589",
+                "stock_code": "21777",
+                "description": null,
+                "quantity": -10,
+                "invoice_date": "2010-12-01 16:50:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "536764",
+                "stock_code": "84952C",
+                "description": null,
+                "quantity": -38,
+                "invoice_date": "2010-12-02 14:42:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "536996",
+                "stock_code": "22712",
+                "description": null,
+                "quantity": -20,
+                "invoice_date": "2010-12-03 15:30:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "536997",
+                "stock_code": "22028",
+                "description": null,
+                "quantity": -20,
+                "invoice_date": "2010-12-03 15:30:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "536998",
+                "stock_code": "85067",
+                "description": null,
+                "quantity": -6,
+                "invoice_date": "2010-12-03 15:30:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537000",
+                "stock_code": "21414",
+                "description": null,
+                "quantity": -22,
+                "invoice_date": "2010-12-03 15:32:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537001",
+                "stock_code": "21653",
+                "description": null,
+                "quantity": -6,
+                "invoice_date": "2010-12-03 15:33:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537003",
+                "stock_code": "85126",
+                "description": null,
+                "quantity": -2,
+                "invoice_date": "2010-12-03 15:33:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537004",
+                "stock_code": "21814",
+                "description": null,
+                "quantity": -30,
+                "invoice_date": "2010-12-03 15:34:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537005",
+                "stock_code": "21692",
+                "description": null,
+                "quantity": -70,
+                "invoice_date": "2010-12-03 15:35:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537006",
+                "stock_code": "21648",
+                "description": null,
+                "quantity": -130,
+                "invoice_date": "2010-12-03 15:36:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537007",
+                "stock_code": "21172",
+                "description": null,
+                "quantity": -80,
+                "invoice_date": "2010-12-03 15:36:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537008",
+                "stock_code": "21161",
+                "description": null,
+                "quantity": -120,
+                "invoice_date": "2010-12-03 15:37:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537010",
+                "stock_code": "22162",
+                "description": null,
+                "quantity": -40,
+                "invoice_date": "2010-12-03 15:38:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537011",
+                "stock_code": "22139",
+                "description": null,
+                "quantity": -5,
+                "invoice_date": "2010-12-03 15:38:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537009",
+                "stock_code": "84534B",
+                "description": null,
+                "quantity": -80,
+                "invoice_date": "2010-12-03 15:38:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537012",
+                "stock_code": "21535",
+                "description": null,
+                "quantity": -12,
+                "invoice_date": "2010-12-03 15:39:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537013",
+                "stock_code": "35965",
+                "description": null,
+                "quantity": -25,
+                "invoice_date": "2010-12-03 15:40:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537014",
+                "stock_code": "21040",
+                "description": null,
+                "quantity": -20,
+                "invoice_date": "2010-12-03 15:40:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            },
+            {
+                "invoice": "537015",
+                "stock_code": "37464",
+                "description": null,
+                "quantity": -14,
+                "invoice_date": "2010-12-03 15:41:00",
+                "price": 0.0,
+                "customer_id": null,
+                "country": "United Kingdom"
+            }
+        ],
+        "file_name": "online_retail_2010_2011.parquet"
+    }
+]

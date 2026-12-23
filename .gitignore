@@ -61,3 +61,6 @@ Thumbs.db
 *.tmp
 *.bak
 *.swp
+.env
+.env.*
+!.env.example
