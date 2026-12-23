@@ -1,0 +1,2 @@
+products_analyzed,actual_demand,predicted_demand,overall_wape,overall_bias,underforecast_products,overforecast_products,balanced_products
+2273,544443.0,487423.62107824266,51.50797503051857,-10.472974934337907,681,1592,0
