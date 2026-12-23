@@ -1,0 +1,7 @@
+-- Create database schemas for enterprise analytics
+
+CREATE SCHEMA IF NOT EXISTS staging;
+
+CREATE SCHEMA IF NOT EXISTS warehouse;
+
+CREATE SCHEMA IF NOT EXISTS analytics;
